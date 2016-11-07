@@ -1,0 +1,1 @@
+[Stavanger Data Science Meetup](https://www.meetup.com/Stavanger-Data-Science-Meetup/)
