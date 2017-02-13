@@ -4,7 +4,7 @@
 | :------------- |:-------------------|:------- |:-------------- |:-------| :--------|
 | Feb? | Pier |Statoil | NLP and working with the tidytext r-package | Waiting  | Not decided|
 | Wedn 8. Mar | Espen Brandt-Kjelsen |Microsoft | Data Science using Cortana Intelligence | Planned |Not decided |
-| Wedn 29. Mar | Diana Ponce |Freelance | Doing Data Science with Jupyter Notebooks | Waiting |Not decided |
+| Wedn 29. Mar | Diana Ponce |Freelance | Doing Data Science with Jupyter Notebooks | Confirmed | Decided |
 | Wedn 19. Apr |  |  |  | Not decided |Not decided |
 | Wedn 10. May |  |  |  | Not decided |Not decided |
 | Wedn 31. May |  |  |  | Not decided |Not decided |
