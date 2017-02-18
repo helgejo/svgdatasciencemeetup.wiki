@@ -2,7 +2,7 @@
 
 | Date          | Presenter           | Company |Title           | Status | Location |
 | :------------- |:-------------------|:------- |:-------------- |:-------| :--------|
-| Wedn 8. Mar | Espen Brandt-Kjelsen |Microsoft | Data Science using Cortana Intelligence | Confirmed |Not decided |
+| Wedn 8. Mar | Espen Brandt-Kjelsen |Microsoft | Data Science using Cortana Intelligence | Confirmed |Bouvet |
 | Wedn 29. Mar | Diana Ponce |Freelance | Doing Data Science with Jupyter Notebooks | Confirmed | Not decided |
 | Wedn 19. Apr | Truls | Knowit | Getting into the basics of machine learning | Confirmed |Not decided |
 | Wedn 10. May |  |  |  | Not decided |Not decided |
