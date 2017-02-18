@@ -13,7 +13,6 @@
 * NLP and working with the tidytext r-package (Pier)
 * Key insights from Data Science Bootcamp course (Pier)
 * Data Science workflow and best practices (Ivan @ Statoil?)
-* Intro to machine learning (rerun of the last one with Truls)
 * Timeseries forecasting (Telenor use case from customer care)
 * Text mining of customer feedback (Helge NPS Study)
 * Data Science and analytics for CLM (Telenor?)
