@@ -2,15 +2,15 @@
 
 | Date          | Presenter           | Company |Title           | Status | Location |
 | :------------- |:-------------------|:------- |:-------------- |:-------| :--------|
-| Feb? | Pier |Statoil | NLP and working with the tidytext r-package | Waiting  | Not decided|
-| Wedn 8. Mar | Espen Brandt-Kjelsen |Microsoft | Data Science using Cortana Intelligence | Planned |Not decided |
+| Wedn 8. Mar | Espen Brandt-Kjelsen |Microsoft | Data Science using Cortana Intelligence | Confirmed |Not decided |
 | Wedn 29. Mar | Diana Ponce |Freelance | Doing Data Science with Jupyter Notebooks | Confirmed | Not decided |
-| Wedn 19. Apr |  |  |  | Not decided |Not decided |
+| Wedn 19. Apr | Truls | Knowit | Getting into the basics of machine learning | Confirmed |Not decided |
 | Wedn 10. May |  |  |  | Not decided |Not decided |
 | Wedn 31. May |  |  |  | Not decided |Not decided |
 | Wedn 21. June |  |  |  | Not decided |Not decided |
 
 # Possible topics for future meetups
+* NLP and working with the tidytext r-package (Pier)
 * Key insights from Data Science Bootcamp course (Pier)
 * Data Science workflow and best practices (Ivan @ Statoil?)
 * Intro to machine learning (rerun of the last one with Truls)
