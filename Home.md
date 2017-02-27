@@ -38,7 +38,7 @@
 | :------------- |:-------------------| :----------------------------------------------------------------- |
 | 07.Apr 16     | Helge J. Bjorland   | [Data Science hypes and reality: What is it and how to get started](https://speakerdeck.com/helgejo/data-science-hypes-and-reality)|
 | 4. May 16         |Bikash Agrawal  |[Kaggle case walkthrough: Restaurant Revenue Prediction](https://www.kaggle.com/c/restaurant-revenue-prediction)| 
-|29. Sep 16 | Krisztian Balog | [Natural Language Processing & Search](https://www.meetup.com/Stavanger-Data-Science-Meetup/events/232678144/) |
+|29. Sep 16 | Krisztian Balog & Pier Lorenzo Paracchini | [Natural Language Processing & Search](https://www.meetup.com/Stavanger-Data-Science-Meetup/events/232678144/) |
 |17. Nov 16 | Truls & Diana | [Getting into the basics of machine learning](https://www.meetup.com/Stavanger-Data-Science-Meetup/events/235415754/)|
 |14. Dec 16 | Søren / Microsoft | [Diving into deep learning](https://www.meetup.com/Stavanger-Data-Science-Meetup/events/235418444/) |
 
